@@ -1,0 +1,4 @@
+[2025-10-01T00:06:53.149Z] [SUCCESS] VM aprovisionada: 59d1b93a-a4b8-484f-8451-aab3a5c7263e (aws)
+[2025-10-01T00:07:28.241Z] [SUCCESS] VM aprovisionada: bfc69460-2e24-4923-9e53-444a0f6773b0 (azure)
+[2025-10-01T00:07:51.758Z] [ERROR] Proveedor no soportado: ibmcloud
+[2025-10-01T00:08:22.255Z] [ERROR] Error aprovisionando VM: Faltan parámetros requeridos para AWS
